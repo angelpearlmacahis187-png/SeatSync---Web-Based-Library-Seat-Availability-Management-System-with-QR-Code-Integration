@@ -1,0 +1,11 @@
+Require all granted
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [END]
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|svg|woff2)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>

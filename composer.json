@@ -1,0 +1,7 @@
+{
+  "name": "seatsync/library",
+  "description": "SeatSync library seat management",
+  "type": "project",
+  "require": {"php": "^8.2", "ext-dom": "*", "ext-mbstring": "*", "ext-pdo": "*", "ext-pdo_mysql": "*", "dompdf/dompdf": "^3.1", "endroid/qr-code": "^5.1"},
+  "config": {"sort-packages": true, "allow-plugins": false}
+}
