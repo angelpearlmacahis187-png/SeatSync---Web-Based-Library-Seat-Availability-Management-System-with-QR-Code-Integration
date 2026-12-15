@@ -1,8 +1,8 @@
 <?php
 declare(strict_types=1);
 define("ROOT", dirname(__DIR__));
-define("APP_PATH", ROOT . "/app-code");
-define("PAGE_PATH", APP_PATH . "/Pages");
+define("APP_PATH", __DIR__);
+define("PAGE_PATH", ROOT . "/frontend/pages");
 $env = is_file(ROOT . "/.env") ? parse_ini_file(ROOT . "/.env", false, INI_SCANNER_RAW) : [];
 function cfg(string $key, string $default = ""): string
 {

@@ -1,0 +1,1 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SeatSync · Service message</title><link rel="stylesheet" href="<?=e(base())?>/css/app.css"><main class="auth-card"><h1>SeatSync</h1><p role="alert"><?=e($message)?></p><a href="<?=e(uri('dashboard'))?>">Return to SeatSync</a></main></html>

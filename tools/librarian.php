@@ -3,13 +3,13 @@ declare(strict_types=1);
 if (PHP_SAPI !== "cli") {
     exit(1);
 }
-require dirname(__DIR__) . "/config/app.php";
+require dirname(__DIR__) . "/backend/config.php";
 use App\Services\Auth;
 try {
     $email = strtolower(trim($argv[1] ?? ""));
     ensure(
         (bool) filter_var($email, FILTER_VALIDATE_EMAIL),
-        "Usage: php scripts/admin.php librarian@institution.edu [--recover]",
+        "Usage: php tools/librarian.php librarian@institution.edu [--recover]",
     );
     $token = locked(function () use ($email, $argv) {
         $user = one("SELECT id,role_id,can_manage_library FROM users WHERE email=?", [$email]);

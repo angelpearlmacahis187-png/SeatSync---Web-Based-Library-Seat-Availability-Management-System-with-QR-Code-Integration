@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-require dirname(__DIR__) . "/config/app.php";
+require dirname(__DIR__, 2) . "/backend/config.php";
 use App\Services\{Auth, Problem};
 use App\Controllers\ApiController;
 $route = $_GET["r"] ?? trim((string) parse_url($_SERVER["REQUEST_URI"], PHP_URL_PATH), "/");
@@ -51,7 +51,7 @@ try {
     ensure($method === "GET", "Method not allowed.", 405);
     $u = Auth::user();
     $route = $route ?: ($u ? "dashboard" : "welcome");
-    $pages = require ROOT . "/routes/web.php";
+    $pages = require APP_PATH . "/routes.php";
     $config = settings();
     if (in_array($route, ["welcome", "terms"], true)) {
         require PAGE_PATH . "/" . $route . ".php";

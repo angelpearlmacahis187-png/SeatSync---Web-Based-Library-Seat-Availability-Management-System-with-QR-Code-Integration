@@ -20,7 +20,7 @@ require __DIR__ . '/head.php';
 <div class="app-shell">
     <aside id="sidebar">
         <a class="brand" href="<?= e(uri('dashboard')) ?>" aria-label="SeatSync home">
-            <img src="<?= e(base()) ?>/assets/icons/mark.svg" alt="">
+            <img src="<?= e(base()) ?>/icons/mark.svg" alt="">
             <span>SeatSync<small><?= e($config['institution']) ?></small></span>
         </a>
         <button type="button" id="nav-close" class="icon-button" aria-label="Close navigation"><i data-lucide="x" aria-hidden="true"></i></button>
@@ -102,9 +102,9 @@ require __DIR__ . '/head.php';
     </form>
     <div id="dialog-content"></div>
 </dialog>
-<script defer src="<?= e(assets('javascript/workspace.js')) ?>"></script>
-<script defer src="<?= e(assets('javascript/management.js')) ?>"></script>
-<?php if ($route === 'reports'): ?><script defer src="<?= e(base()) ?>/assets/vendor/chart.umd.js"></script><?php endif; ?>
-<?php if ($route === 'scan'): ?><script defer src="<?= e(base()) ?>/assets/vendor/html5-qrcode.min.js"></script><?php endif; ?>
+<script defer src="<?= e(assets('js/workspace.js')) ?>"></script>
+<script defer src="<?= e(assets('js/management.js')) ?>"></script>
+<?php if ($route === 'reports'): ?><script defer src="<?= e(base()) ?>/libraries/chart.umd.js"></script><?php endif; ?>
+<?php if ($route === 'scan'): ?><script defer src="<?= e(base()) ?>/libraries/html5-qrcode.min.js"></script><?php endif; ?>
 </body>
 </html>

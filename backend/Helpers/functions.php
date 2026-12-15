@@ -94,11 +94,11 @@ function e(mixed $s): string
 }
 function base(): string
 {
-    return rtrim(cfg("APP_URL", "http://localhost/seatsync/public"), "/");
+    return rtrim(cfg("APP_URL", "http://localhost/seatsync/frontend/public"), "/");
 }
 function assets(string $name): string
 {
-    return base() . '/assets/' . $name . '?v=' . filemtime(ROOT . '/public/assets/' . $name);
+    return base() . '/' . $name . '?v=' . filemtime(ROOT . '/frontend/public/' . $name);
 }
 function uri(string $route): string
 {

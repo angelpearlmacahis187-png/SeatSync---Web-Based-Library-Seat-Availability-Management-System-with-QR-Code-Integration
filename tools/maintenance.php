@@ -2,7 +2,7 @@
 if (PHP_SAPI !== "cli") {
     exit(1);
 }
-require dirname(__DIR__) . "/config/app.php";
+require dirname(__DIR__) . "/backend/config.php";
 try {
     App\Services\Library::maintain(true);
     run("DELETE FROM auth_attempts WHERE started_at<UTC_TIMESTAMP()-INTERVAL 1 DAY");
